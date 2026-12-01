@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="PataVerde_Oracle" id="D3C156BD-8593-64E7-5756-E73E9E80C15A" version="3.5">
+<createdBy>marce</createdBy>
+<createdTime>2026-12-01 18:03:14 UTC</createdTime>
+<ownerDesignName>PataVerde_Oracle</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>D3C156BD-8593-64E7-5756-E73E9E80C15A</designId>
+</OSDM_Design>
